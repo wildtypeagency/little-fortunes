@@ -670,7 +670,7 @@ body {
     }
 }
 :root {
-    --heading-font: "instrument-sans", sans-serif;
+    --heading-font: "instrument-serif", serif;
     --body-font: "providence-sans", sans-serif;
 }
 
