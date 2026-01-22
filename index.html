@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Little Fortunes - Scan. Open. Smile.">
+    <title>Little Fortunes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://use.typekit.net/ebe3asa.css">
+</head>
+<body>
+    <div class="container">
+        <button class="home-button" id="homeBtn" aria-label="Ga naar homepagina">
+            <span class="home-icon" aria-hidden="true"></span>
+        </button>
+        <header class="hero">
+            <h1 class="hero-title">Little Fortunes</h1>
+            <p class="hero-subtitle">What is your fortune today?</p>
+        </header>
+
+        <main class="fortune-container">
+            <!-- Homepage: gesloten koekje -->
+            <div class="cookie-display" id="cookieDisplay">
+                <img class="cookie-closed" id="cookieClosed" src="Fortune cookie.png" alt="Gelukskoekje">
+                
+                <!-- Animated cookie stages -->
+                <div class="cookie-stage" id="cookieStage" data-state="closed">
+                    <div class="cookie-side left">
+                        <div class="cookie-layers">
+                            <img class="layer bottom" src="Cookie bottomlayer 1.png" alt="">
+                            <div class="fortune-slip" id="fortuneSlip">
+                                <p class="fortune-text" id="fortuneText"></p>
+                            </div>
+                            <img class="layer top" src="Cookie toplayer 1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="cookie-side right">
+                        <div class="cookie-layers">
+                            <img class="layer bottom" src="Cookie bottomlayer 2.png" alt="">
+                            <img class="layer top" src="Cookie toplayer 2.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="actions" id="actions">
+                <button class="btn btn-primary" id="newFortuneBtn" aria-label="Nieuwe spreuk">
+                    <span>Nieuwe spreuk</span>
+                </button>
+
+                <div class="theme-buttons" role="group" aria-label="Kies thema">
+                    <button class="btn-toggle" data-theme="classic">Classic</button>
+                    <button class="btn-toggle" data-theme="unhinged">Unhinged</button>
+                    <button class="btn-toggle" data-theme="motivatie">Motivatie</button>
+                </div>
+                
+                <button class="secondary-action text-action" id="copyFortuneBtn" aria-label="Kopieer spreuk">
+                    <span>Kopieer</span>
+                </button>
+
+                <button class="secondary-action text-action" id="saveImageBtn" aria-label="Bewaar afbeelding">
+                    <span>Bewaar afbeelding</span>
+                </button>
+
+                <button class="secondary-action text-action" id="shareFortuneBtn" aria-label="Deel spreuk">
+                    <span>Deel als afbeelding</span>
+                </button>
+            </div>
+        </main>
+
+        <div class="toast" id="toast" aria-live="polite" role="status"></div>
+    </div>
+
+    <script src="fortunes.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
