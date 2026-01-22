@@ -671,7 +671,7 @@ body {
 }
 :root {
     --heading-font: "instrument-serif", serif;
-    --body-font: "providence-sans", sans-serif;
+    --body-font: "ff-providence-sans-web-pro", "providence-sans", sans-serif;
 }
 
 body { font-family: var(--body-font); }
